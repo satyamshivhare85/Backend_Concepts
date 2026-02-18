@@ -343,7 +343,3 @@ io.on("connection", (socket) => {
 ```
 
 ---
-
-If you want, I can also make a **tiny mental map connecting Pub-Sub → WebSockets → Real-Time Chat → Notifications** so it sticks in your head for interviews.
-
-Do you want me to make that?
